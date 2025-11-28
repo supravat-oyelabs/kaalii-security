@@ -1,0 +1,15 @@
+{
+    "name": "license-protection/core",
+    "autoload": {
+        "psr-4": {
+            "LicenseProtection\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "LicenseProtection\\LicenseProtectionServiceProvider"
+            ]
+        }
+    }
+}
